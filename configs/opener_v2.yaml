@@ -1,0 +1,16 @@
+# Extra fixed-opener condition.
+# Motivo: com temperatura 0 o 1.º prompt é igual em todos os alvos; no piloto o 3B
+# abria sempre com "ABACAX" (6 letras) e perdia na 1.ª jogada -> uma única falha
+# repetida, não N jogos independentes. Aqui a 1.ª tentativa é a abertura em cache do
+# solver de entropia (cache/entropy_first_*.json = "seria"), injetada no histórico; o
+# LLM joga a partir da 2.ª. Prompts v2, regras e temperatura iguais à corrida principal.
+name: opener_v2
+models: [qwen2.5:3b, qwen2.5:7b]
+modes: [M0, M1]
+n_targets: 100
+opening: seria
+num_predict: 128
+temperature: 0.0
+seed: 42
+k_candidates: 30
+out: results/opener_v2.jsonl

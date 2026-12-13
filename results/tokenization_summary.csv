@@ -1,0 +1,7 @@
+conjunto,forma,media,n=1,n=2,n=3,n=4,n=5,n>=6
+alvos (100),texto,1.89,15,81,4,0,0,0
+alvos (100),prompt,2.4,0,60,40,0,0,0
+alvos (100),separada,5.0,0,0,0,0,100,0
+allowed (5427),texto,2.05,397,4341,684,5,0,0
+allowed (5427),prompt,2.51,22,2612,2780,13,0,0
+allowed (5427),separada,5.0,0,0,0,0,5427,0

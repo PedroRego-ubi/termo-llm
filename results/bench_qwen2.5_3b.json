@@ -1,0 +1,86 @@
+{
+ "model": "qwen2.5:3b",
+ "num_predict": 128,
+ "n": 9,
+ "s_per_move_mean": 3.7189358870188394,
+ "s_per_move_median": 3.643604040145874,
+ "s_per_move_max": 4.795496225357056,
+ "gen_tok_s_mean": 49.552629964680456,
+ "gen_tokens_mean": 41.111111111111114,
+ "load_s": 111.03048133850098,
+ "runs": [
+  {
+   "wall_s": 2.364415407180786,
+   "prompt_tokens": 249,
+   "gen_tokens": 8,
+   "gen_tok_s": 32.05526327388417,
+   "prompt_tok_s": 4156.720030716325,
+   "answer_tail": "PALAVRA: NINHA"
+  },
+  {
+   "wall_s": 3.643604040145874,
+   "prompt_tokens": 273,
+   "gen_tokens": 31,
+   "gen_tok_s": 50.20576264982776,
+   "prompt_tok_s": 281.54895239038154,
+   "answer_tail": "ores, a próxima palavra a ser testada seria:\n\nPALAVRA: NÃO É"
+  },
+  {
+   "wall_s": 4.795496225357056,
+   "prompt_tokens": 289,
+   "gen_tokens": 88,
+   "gen_tok_s": 49.39194585744699,
+   "prompt_tok_s": 309.0459569517161,
+   "answer_tail": "a palavra que se encaixa nessas condições é:\n\nPALAVRA: CASAS"
+  },
+  {
+   "wall_s": 3.0352416038513184,
+   "prompt_tokens": 249,
+   "gen_tokens": 8,
+   "gen_tok_s": 54.673191000792755,
+   "prompt_tok_s": 311.94720199646207,
+   "answer_tail": "PALAVRA: ENFORC"
+  },
+  {
+   "wall_s": 4.638606548309326,
+   "prompt_tokens": 276,
+   "gen_tokens": 80,
+   "gen_tok_s": 49.26329816549636,
+   "prompt_tok_s": 292.54084442550703,
+   "answer_tail": "a S em uma posição desconhecida, como SABER.\n\nPALAVRA: SABER"
+  },
+  {
+   "wall_s": 4.489197254180908,
+   "prompt_tokens": 308,
+   "gen_tokens": 73,
+   "gen_tok_s": 49.37142733472746,
+   "prompt_tok_s": 320.10575961720343,
+   "answer_tail": " e 's' e ausência de 'a', 'c', 'd', 'i', 'l', 'n', 'p', 'r')"
+  },
+  {
+   "wall_s": 3.081984758377075,
+   "prompt_tokens": 250,
+   "gen_tokens": 7,
+   "gen_tok_s": 55.93600920546894,
+   "prompt_tok_s": 287.1032090099878,
+   "answer_tail": "PALAVRA: CHATE"
+  },
+  {
+   "wall_s": 4.3054399490356445,
+   "prompt_tokens": 269,
+   "gen_tokens": 68,
+   "gen_tok_s": 49.31942815573625,
+   "prompt_tok_s": 318.36881547864203,
+   "answer_tail": " Uma palavra que atende a esses critérios é:\n\nPALAVRA: CHANE"
+  },
+  {
+   "wall_s": 3.1164371967315674,
+   "prompt_tokens": 287,
+   "gen_tokens": 7,
+   "gen_tok_s": 55.75734403874339,
+   "prompt_tok_s": 315.6513581257128,
+   "answer_tail": "PALAVRA: CHAFE"
+  }
+ ],
+ "example_prompt": "Estás a jogar Termo (Wordle em português do Brasil).\nRegras: adivinha uma palavra de 5 letras em 6 tentativas. Acentos e cedilha são ignorados.\nFeedback por letra: G = letra certa na posição certa; Y = a letra existe na palavra mas noutra posição; B = a letra não existe (ou já não há mais ocorrências).\n\nTentativas até agora (letras separadas por espaços):\n1. L E N I N  ->  B G B B B\n2. S E C A R  ->  Y G B B B\n\nResumo das restrições:\n- Posições conhecidas: _ E _ _ _\n- Letras presentes: S (não na posição 1)\n- Letras excluídas: A, C, I, L, N, R\n\nEscolhe a próxima tentativa: uma palavra portuguesa real de 5 letras, consistente com todas as restrições.\nPodes pensar brevemente (no máximo 3 frases). Termina com uma linha no formato exato:\nPALAVRA: xxxxx"
+}

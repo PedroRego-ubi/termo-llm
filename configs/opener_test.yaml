@@ -1,0 +1,11 @@
+# Teste da condição "abertura fixa": 2 jogos (alvos do piloto, fora dos 100 de teste).
+name: opener_test
+models: [qwen2.5:3b]
+modes: [M0]
+targets: [etapa, tubos]
+opening: seria
+num_predict: 128
+temperature: 0.0
+seed: 42
+k_candidates: 30
+out: results/opener_test.jsonl

@@ -1,0 +1,86 @@
+{
+ "model": "qwen2.5:7b",
+ "num_predict": 128,
+ "n": 9,
+ "s_per_move_mean": 4.769466373655531,
+ "s_per_move_median": 4.730186700820923,
+ "s_per_move_max": 7.215602397918701,
+ "gen_tok_s_mean": 10.335897448277581,
+ "gen_tokens_mean": 9.777777777777779,
+ "load_s": 10.130694389343262,
+ "runs": [
+  {
+   "wall_s": 3.1915810108184814,
+   "prompt_tokens": 249,
+   "gen_tokens": 8,
+   "gen_tok_s": 8.510511545572726,
+   "prompt_tok_s": 1287.4271621279258,
+   "answer_tail": "PALAVRA: CADAÚ"
+  },
+  {
+   "wall_s": 4.850575923919678,
+   "prompt_tokens": 273,
+   "gen_tokens": 8,
+   "gen_tok_s": 10.578806155278361,
+   "prompt_tok_s": 134.04220218081264,
+   "answer_tail": "PALAVRA: CADAÚ"
+  },
+  {
+   "wall_s": 4.730186700820923,
+   "prompt_tokens": 289,
+   "gen_tokens": 7,
+   "gen_tok_s": 10.702562040458742,
+   "prompt_tok_s": 143.6009146732309,
+   "answer_tail": "PALAVRA: CASAR"
+  },
+  {
+   "wall_s": 4.413346767425537,
+   "prompt_tokens": 249,
+   "gen_tokens": 7,
+   "gen_tok_s": 10.844693149407338,
+   "prompt_tok_s": 144.95968199688076,
+   "answer_tail": "PALAVRA: PERNA"
+  },
+  {
+   "wall_s": 4.889299392700195,
+   "prompt_tokens": 276,
+   "gen_tokens": 8,
+   "gen_tok_s": 10.579757485509038,
+   "prompt_tok_s": 133.64594863928087,
+   "answer_tail": "PALAVRA: SEBRA"
+  },
+  {
+   "wall_s": 4.74906849861145,
+   "prompt_tokens": 308,
+   "gen_tokens": 7,
+   "gen_tok_s": 10.791860470494282,
+   "prompt_tok_s": 152.78535641648892,
+   "answer_tail": "PALAVRA: SEPAR"
+  },
+  {
+   "wall_s": 4.419241189956665,
+   "prompt_tokens": 250,
+   "gen_tokens": 7,
+   "gen_tok_s": 10.875036509051137,
+   "prompt_tok_s": 145.51067553622138,
+   "answer_tail": "PALAVRA: CHEIA"
+  },
+  {
+   "wall_s": 4.466295480728149,
+   "prompt_tokens": 269,
+   "gen_tokens": 7,
+   "gen_tok_s": 10.809825822820779,
+   "prompt_tok_s": 153.00808781412874,
+   "answer_tail": "PALAVRA: CHEIA"
+  },
+  {
+   "wall_s": 7.215602397918701,
+   "prompt_tokens": 287,
+   "gen_tokens": 29,
+   "gen_tok_s": 9.330023855905825,
+   "prompt_tok_s": 141.5674625684777,
+   "answer_tail": " palavra que se encaixa perfeitamente seria:\n\nPALAVRA: CHEIA"
+  }
+ ],
+ "example_prompt": "Estás a jogar Termo (Wordle em português do Brasil).\nRegras: adivinha uma palavra de 5 letras em 6 tentativas. Acentos e cedilha são ignorados.\nFeedback por letra: G = letra certa na posição certa; Y = a letra existe na palavra mas noutra posição; B = a letra não existe (ou já não há mais ocorrências).\n\nTentativas até agora (letras separadas por espaços):\n1. L E N I N  ->  B G B B B\n2. S E C A R  ->  Y G B B B\n\nResumo das restrições:\n- Posições conhecidas: _ E _ _ _\n- Letras presentes: S (não na posição 1)\n- Letras excluídas: A, C, I, L, N, R\n\nEscolhe a próxima tentativa: uma palavra portuguesa real de 5 letras, consistente com todas as restrições.\nPodes pensar brevemente (no máximo 3 frases). Termina com uma linha no formato exato:\nPALAVRA: xxxxx"
+}

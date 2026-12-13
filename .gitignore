@@ -1,0 +1,34 @@
+# ambiente
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# segredos
+.env
+*.key
+
+# dados descarregados e caches
+data/raw/
+cache/
+*.npy
+*.npz
+
+# modelos
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# relatório (artefactos LaTeX)
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+
+# entrega
+*.zip
+
+# logs das corridas longas (os resultados ficam no JSONL)
+results/*.log

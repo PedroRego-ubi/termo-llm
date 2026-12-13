@@ -1,0 +1,11 @@
+# Main run: 2 models x 3 modes x 100 targets,
+# prompts v2 congelados (iguais aos do piloto v2).
+name: main_v2
+models: [qwen2.5:3b, qwen2.5:7b]
+modes: [M0, M1, M2]
+n_targets: 100
+num_predict: 128
+temperature: 0.0
+seed: 42
+k_candidates: 30
+out: results/main_v2.jsonl

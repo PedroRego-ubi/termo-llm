@@ -1,0 +1,11 @@
+run,model,mode,pedidos,inv_mal_formatada,inv_comprimento,inv_fora_do_dicionario,violacoes,%ignora_verde,%reusa_excluida,%posicao_proibida,%ignora_amarela,%excede_contagem,%repete_tentativa
+main_v2,qwen2.5:3b,M0,300,0,300,0,0,,,,,,
+main_v2,qwen2.5:3b,M1,300,0,300,0,0,,,,,,
+main_v2,qwen2.5:3b,M2,486,0,9,54,66,50.0,59.1,72.7,48.5,39.4,72.7
+main_v2,qwen2.5:7b,M0,623,0,11,351,161,29.2,97.5,48.4,65.8,9.3,19.9
+main_v2,qwen2.5:7b,M1,665,0,19,257,251,30.7,78.9,74.5,29.9,23.5,52.6
+main_v2,qwen2.5:7b,M2,408,0,0,8,4,75.0,0.0,75.0,75.0,50.0,50.0
+opener_v2,qwen2.5:3b,M0,476,0,51,199,220,59.1,93.2,42.7,84.1,12.7,66.4
+opener_v2,qwen2.5:3b,M1,438,0,82,104,249,47.8,96.0,78.7,37.3,36.5,75.1
+opener_v2,qwen2.5:7b,M0,691,0,8,374,309,35.9,90.6,58.3,93.9,17.2,57.6
+opener_v2,qwen2.5:7b,M1,545,0,15,175,351,20.5,87.7,84.9,39.9,19.4,58.4

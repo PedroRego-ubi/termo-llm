@@ -1,0 +1,12 @@
+# Piloto do Bloco 3: 5 alvos x 3 modos x 2 modelos, prompts v2 (congelados).
+# Alvos do piloto = reservas 110-114 da ordem fixa (target_order.txt), FORA dos
+# 100 alvos de teste, para a afinação dos prompts não "ver" os alvos da avaliação.
+name: pilot_v2
+models: [qwen2.5:3b, qwen2.5:7b]
+modes: [M0, M1, M2]
+targets: [etapa, tubos, enfim, copas, esses]
+num_predict: 128
+temperature: 0.0
+seed: 42
+k_candidates: 30
+out: results/pilot_v2.jsonl

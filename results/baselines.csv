@@ -1,0 +1,301 @@
+solver,pos,target,won,attempts,guesses,feedbacks
+random_consistent,1,casou,True,4,bahia darem casos casou,BGBBB BGBBB GGGGB GGGGG
+top_frequency,1,casou,True,5,muito houve falou parou casou,BYBBY BYYBB BGBGG BGBGG GGGGG
+entropy,1,casou,True,3,seria calos casou,YBBBY GGBGY GGGGG
+random_consistent,2,casco,True,5,feder lutas sambo nasco casco,BBBBB BBBYY YGBBG BGGGG GGGGG
+top_frequency,2,casco,True,4,muito sendo posso casco,BBBBG YBBBG BBGBG GGGGG
+entropy,2,casco,True,4,seria calos canso casco,YBBBY GGBYY GGBYG GGGGG
+random_consistent,3,pouca,True,3,varra fosca pouca,BBBBG BGBGG GGGGG
+top_frequency,3,pouca,True,4,muito houve roupa pouca,BYBBY BGGBB BGGYG GGGGG
+entropy,3,pouca,True,4,seria cauta louca pouca,BBBBG YBGBG BGGGG GGGGG
+random_consistent,4,comeu,True,3,dutos ocupo comeu,BYBYB YYYBB GGGGG
+top_frequency,4,comeu,True,3,muito comum comeu,YYBBY GGGYB GGGGG
+entropy,4,comeu,True,4,seria multe exumo comeu,BYBBB YYBBY YBYYY GGGGG
+random_consistent,5,oucam,True,4,urram sumam lutam oucam,YBBGG BGBGG BGBGG GGGGG
+top_frequency,5,oucam,True,4,muito humor ouvem oucam,YGBBY BGYYB GGBBG GGGGG
+entropy,5,oucam,True,4,seria talco cocam oucam,BBBBY BYBYY BYGGG GGGGG
+random_consistent,6,pavao,True,6,geram bolai oncas puxao papao pavao,BBBGB BYBGB YBBGB GBBGG GGBGG GGGGG
+top_frequency,6,pavao,True,5,muito sendo corpo japao pavao,BBBBG BBBBG BBBYG BGYGG GGGGG
+entropy,6,pavao,True,4,seria talco magno pavao,BBBBY BGBBG BGBBG GGGGG
+random_consistent,7,alega,True,4,magno julga leiga alega,BYYBB BBYGG YYBGG GGGGG
+top_frequency,7,alega,True,5,muito fazer essas chega alega,BBBBB BYBYB YBBYB BBGGG GGGGG
+entropy,7,alega,True,3,seria alema alega,BYBBG GGGBG GGGGG
+random_consistent,8,ponha,True,6,icemo gabou volva joana sonha ponha,BBBBY BYBYB BGBBG BGBYG BGGGG GGGGG
+top_frequency,8,ponha,True,5,muito sobre local joana ponha,BBBBY BGBBB BGBYB BGBYG GGGGG
+entropy,8,ponha,True,4,seria cauta molha ponha,BBBBG BBBBG BGBGG GGGGG
+random_consistent,9,posso,True,5,janto vibro golfo moemo posso,BBBBG BBBBG BGBBG BGBBG GGGGG
+top_frequency,9,posso,True,3,muito sendo posso,BBBBG YBBBG GGGGG
+entropy,9,posso,True,5,seria tosco fosso nosso posso,YBBBB BGGBG BGGGG BGGGG GGGGG
+random_consistent,10,regem,True,3,varre rieis regem,BBYBY GBYBB GGGGG
+top_frequency,10,regem,True,6,muito fazem devem serem recem regem,YBBBB BBBGG BGBGG BGYGG GGBGG GGGGG
+entropy,10,regem,True,5,seria temer recem refem regem,BGYBB BGYGY GGBGG GGBGG GGGGG
+random_consistent,11,hindu,True,3,infla hinos hindu,YYBBB GGGBB GGGGG
+top_frequency,11,hindu,True,4,muito daqui pediu hindu,BYYBB YBBYY BBYYG GGGGG
+entropy,11,hindu,True,3,seria cinto hindu,BBBYB BGGBB GGGGG
+random_consistent,12,mural,True,4,caixa donas lutam mural,BYBBB BBBGB YGBGY GGGGG
+top_frequency,12,mural,True,3,muito mudar mural,GGBBB GGBGY GGGGG
+entropy,12,mural,True,3,seria marco mural,BBGBY GYGBB GGGGG
+random_consistent,13,chame,True,5,brins exato chale chave chame,BBBBB YBGBB GGGBG GGGBG GGGGG
+top_frequency,13,chame,True,4,muito fazem exame chame,YBBBB BYBYY BBGGG GGGGG
+entropy,13,chame,True,4,seria cante chale chame,BYBBY GYBBG GGGBG GGGGG
+random_consistent,14,gesto,True,5,lenin secar depos gesso gesto,BGBBB YGBBB BGBYY GGGBG GGGGG
+top_frequency,14,gesto,True,4,muito tanto certo gesto,BBBGG BBBGG BGBGG GGGGG
+entropy,14,gesto,True,4,seria leste cesto gesto,YGBBB BGGGB BGGGG GGGGG
+random_consistent,15,donos,True,5,bahia feres lusos coxos donos,BBBBB BBBBG BBBGG BGBGG GGGGG
+top_frequency,15,donos,True,4,muito sobre nossa donos,BBBBY YGBBB YGYBB GGGGG
+entropy,15,donos,True,6,seria tosco gomos bolos novos donos,YBBBB BGYBY BGBGG BGBGG YGBGG GGGGG
+random_consistent,16,entro,True,3,roera negro entro,BYYGB YYBGG GGGGG
+top_frequency,16,entro,True,3,muito estao entro,BBBYG GBGBG GGGGG
+entropy,16,entro,True,4,seria prece rodem entro,BYYBB BYYBB YYBYB GGGGG
+random_consistent,17,ritos,True,4,aspas gelos trios ritos,BBBBG BBBGG YYYGG GGGGG
+top_frequency,17,ritos,True,4,muito tipos ditos ritos,BBYYY YGBGG BGGGG GGGGG
+entropy,17,ritos,True,3,seria trios ritos,YBYYB YYYGG GGGGG
+random_consistent,18,feios,True,5,raiai boiem exilo seios feios,BBGBB BYGYB YBGBY BGGGG GGGGG
+top_frequency,18,feios,True,4,muito coisa seios feios,BBGBY BYGYB BGGGG GGGGG
+entropy,18,feios,True,3,seria ceies feios,YGBYB BGGBG GGGGG
+random_consistent,19,netos,True,3,atuar tendi netos,BYBBB YGYBB GGGGG
+top_frequency,19,netos,True,4,muito todos fatos netos,BBBYY YBBGG BBGGG GGGGG
+entropy,19,netos,True,4,seria leste fetos netos,YGBBB BGYYB BGGGG GGGGG
+random_consistent,20,comia,True,4,andai imola moita comia,YBBBY YYYBG YGYBG GGGGG
+top_frequency,20,comia,True,3,muito vimos comia,YBYBY BYGYB GGGGG
+entropy,20,comia,True,4,seria valia india comia,BBBGG BBBGG BBBGG GGGGG
+random_consistent,21,mitos,True,5,migro minou micos mixos mitos,GGBBY GGBGB GGBGG GGBGG GGGGG
+top_frequency,21,mitos,True,2,muito mitos,GBYYY GGGGG
+entropy,21,mitos,True,3,seria pisco mitos,YBBYB BGYBY GGGGG
+random_consistent,22,salao,True,4,pifai cocal latao salao,BBBGB BYBGY YGBGG GGGGG
+top_frequency,22,salao,True,3,muito sendo salao,BBBBG GBBBG GGGGG
+entropy,22,salao,True,3,seria salmo salao,GBBBY GGGBG GGGGG
+random_consistent,23,datas,False,6,fujem orgao ilhas batas patas catas,BBBBB BBBGB BBBGG BGGGG BGGGG BGGGG
+top_frequency,23,datas,True,4,muito entre altas datas,BBBYB BBGBB YBGGG GGGGG
+entropy,23,datas,True,5,seria calos gatas batas datas,YBBBY BGBBG BGGGG BGGGG GGGGG
+random_consistent,24,punir,True,4,arrea fugir bulir punir,BYBBB BGBGG BGBGG GGGGG
+top_frequency,24,punir,True,4,muito quais fugir punir,BGYBB BGBGB BGBGG GGGGG
+entropy,24,punir,True,5,seria fugir zunir munir punir,BBYGB BGBGG BGGGG BGGGG GGGGG
+random_consistent,25,devia,True,4,deles deixo decai devia,GGBBB GGYBB GGBYY GGGGG
+top_frequency,25,devia,True,4,muito ainda ideia devia,BBYBB BYBYG BYYGG GGGGG
+entropy,25,devia,True,3,seria media devia,BGBGG BGYGG GGGGG
+random_consistent,26,sente,True,6,vedem feche beire legue tente sente,BGBYB BGBBG BGBBG BGBBG BGGGG GGGGG
+top_frequency,26,sente,True,4,muito parte gente sente,BBBGB BBBGG BGGGG GGGGG
+entropy,26,sente,True,3,seria senso sente,GGBBB GGGBB GGGGG
+random_consistent,27,crias,True,5,morri pifar arias irias crias,BBYBY BYBGY BGGGG BGGGG GGGGG
+top_frequency,27,crias,True,4,muito feira criar crias,BBGBB BBGYY GGGGB GGGGG
+entropy,27,crias,True,2,seria crias,YBYYY GGGGG
+random_consistent,28,mudas,True,6,notam rimas mapas mulas musas mudas,BBBGY BBYGG GBBGG GGBGG GGBGG GGGGG
+top_frequency,28,mudas,True,4,muito mudar mudam mudas,GGBBB GGGGB GGGGB GGGGG
+entropy,28,mudas,True,4,seria calos numas mudas,YBBBY BYBBG BGYGG GGGGG
+random_consistent,29,acaso,True,3,medis acuso acaso,BBBBY GGBGG GGGGG
+top_frequency,29,acaso,True,4,muito sendo posso acaso,BBBBG YBBBG BBBGG GGGGG
+entropy,29,acaso,True,3,seria calos acaso,YBBBY YYBYY GGGGG
+random_consistent,30,deles,True,6,abafa sujei notes peles zeles deles,BBBBB YBBGB BBBGG BGGGG BGGGG GGGGG
+top_frequency,30,deles,True,4,muito fazer esses deles,BBBBB BBBGB YBBGG GGGGG
+entropy,30,deles,True,3,seria leste deles,YGBBB YGYBY GGGGG
+random_consistent,31,botar,True,4,delas cocar notar botar,BBBGB BGBGG BGGGG GGGGG
+top_frequency,31,botar,True,6,muito todos hotel votar notar botar,BBBYY YGBBB BGGBB BGGGG BGGGG GGGGG
+entropy,31,botar,True,5,seria arcar molar dotar botar,BBYBY BBBGG BGBGG BGGGG GGGGG
+random_consistent,32,negam,True,4,arpoo selva cegai negam,YBBBB BGBBY BGGGB GGGGG
+top_frequency,32,negam,False,6,muito fazem sejam deram levam pegam,YBBBB BYBYG BGBGG BGBGG BGBGG BGGGG
+entropy,32,negam,True,4,seria velam mecam negam,BGBBY BGBGG BGBGG GGGGG
+random_consistent,33,gasto,True,4,clube gravo gamao gasto,BBBBB GBYBG GGBBG GGGGG
+top_frequency,33,gasto,True,4,muito tanto salto gasto,BBBGG BGBGG YGBGG GGGGG
+entropy,33,gasto,True,3,seria calos gasto,YBBBY BGBYY GGGGG
+random_consistent,34,judia,True,6,ocupa unira mumia luzia sutia judia,BBYBG YBYBG BGBGG BGBGG BGBGG GGGGG
+top_frequency,34,judia,True,4,muito quais duzia judia,BGYBB BGYGB YGBGG GGGGG
+entropy,34,judia,True,4,seria valia india judia,BBBGG BBBGG BBGGG GGGGG
+random_consistent,35,monta,True,5,usais ganho conta tonta monta,BBYBB BYGBY BGGGG BGGGG GGGGG
+top_frequency,35,monta,True,3,muito morte monta,GBBGY GGBGB GGGGG
+entropy,35,monta,True,3,seria cauta monta,BBBBG BBBGG GGGGG
+random_consistent,36,usina,True,4,mirou induz punis usina,BYBBY YYBYB BYYYY GGGGG
+top_frequency,36,usina,True,3,muito unica usina,BYGBB GYGBG GGGGG
+entropy,36,usina,True,4,seria ciosa asila usina,YBBYG BYBYG BGGBG GGGGG
+random_consistent,37,pagos,True,6,cheio tomba assou papos panos pagos,BBBBY BYBBY YYBGB GGBGG GGBGG GGGGG
+top_frequency,37,pagos,True,5,muito sobre dados casos pagos,BBBBY YYBBB BGBGG BGBGG GGGGG
+entropy,37,pagos,True,5,seria calos gamos bagos pagos,YBBBY BGBGG YGBGG BGGGG GGGGG
+random_consistent,38,fitas,True,2,votar fitas,BBGGB GGGGG
+top_frequency,38,fitas,True,5,muito tinha vital citar fitas,BBYYB YGBBY BGGGB BGGGB GGGGG
+entropy,38,fitas,True,6,seria dicas filas figas finas fitas,YBBYY BGBGG GGBGG GGBGG GGBGG GGGGG
+random_consistent,39,volte,True,3,vises venho volte,GBBYB GYBBY GGGGG
+top_frequency,39,volte,True,3,muito volta volte,BBBGY GGGGB GGGGG
+entropy,39,volte,True,3,seria multe volte,BYBBB BBGGG GGGGG
+random_consistent,40,opcao,True,5,menus horda fatio alojo opcao,BBBBB BYBBY BYBBG YBYBG GGGGG
+top_frequency,40,opcao,True,4,muito sendo corpo opcao,BBBBG BBBBG YYBYG GGGGG
+entropy,40,opcao,True,4,seria talco coamo opcao,BBBBY BYBYG YYYBG GGGGG
+random_consistent,41,porca,True,5,gasto moura forja corca porca,BYBBY BGBYG BGGBG BGGGG GGGGG
+top_frequency,41,porca,True,4,muito sobre forca porca,BBBBY BGBYB BGGGG GGGGG
+entropy,41,porca,True,5,seria torca corca forca porca,BBGBG BGGGG BGGGG BGGGG GGGGG
+random_consistent,42,bicos,True,4,olhai beico bicou bicos,YBBBY GBYYY GGGGB GGGGG
+top_frequency,42,bicos,False,6,muito podia heroi vivos sinos fixos,BBYBY BYBYB BBBGY BGBGG BGBGG BGBGG
+entropy,42,bicos,True,3,seria pisco bicos,YBBYB BGYYY GGGGG
+random_consistent,43,segui,True,3,guiam ungis segui,YYYBB YBGYY GGGGG
+top_frequency,43,segui,True,3,muito daqui segui,BYYBB BBBGG GGGGG
+entropy,43,segui,True,2,seria segui,GGBYB GGGGG
+random_consistent,44,neles,False,6,capas roeis fujes veles deles zeles,BBBBG BBYBG BBBGG BGGGG BGGGG BGGGG
+top_frequency,44,neles,True,5,muito fazer esses deles neles,BBBBB BBBGB YBBGG BGGGG GGGGG
+entropy,44,neles,True,6,seria leste deles geles meles neles,YGBBB YGYBY BGGGG BGGGG BGGGG GGGGG
+random_consistent,45,cabra,True,4,vedem nocao braca cabra,BBBBB BBYYB YYYYG GGGGG
+top_frequency,45,cabra,True,4,muito fazer caras cabra,BBBBB BGBBY GGYYB GGGGG
+entropy,45,cabra,True,3,seria coara cabra,BBYBG GBYGG GGGGG
+random_consistent,46,lidos,True,4,zombe ganho ditos lidos,BYBBB BBBBY YGBGG GGGGG
+top_frequency,46,lidos,True,3,muito podia lidos,BBYBY BYGYB GGGGG
+entropy,46,lidos,True,6,seria pisco mitos finos uivos lidos,YBBYB BGYBY BGBGG BGBGG BGBGG GGGGG
+random_consistent,47,abate,True,5,loque verme digne abste abate,BBBBG BBBBG BBBBG GGBGG GGGGG
+top_frequency,47,abate,True,3,muito parte abate,BBBGB BYBGG GGGGG
+entropy,47,abate,True,4,seria cante boate abate,BYBBY BYBGG YBGGG GGGGG
+random_consistent,48,prega,True,5,socio herda prema preta prega,BBBBB BYYBG GGGBG GGGBG GGGGG
+top_frequency,48,prega,True,4,muito fazer geral prega,BBBBB BYBYY YYYYB GGGGG
+entropy,48,prega,True,3,seria preta prega,BYYBG GGGBG GGGGG
+random_consistent,49,viste,True,5,cedeu manje prive visse viste,BYBBB BBBBG BBYYG GGGBG GGGGG
+top_frequency,49,viste,True,3,muito lista viste,BBYGB BGGGB GGGGG
+entropy,49,viste,True,5,seria times diste liste viste,YYBYB YGBYY BGGGG BGGGG GGGGG
+random_consistent,50,doida,True,4,arfai media disca doida,YBBBY BBYYG GYBBG GGGGG
+top_frequency,50,doida,True,5,muito coisa noiva loira doida,BBGBY BGGBG BGGBG BGGBG GGGGG
+entropy,50,doida,True,4,seria atica opina doida,BBBYG BBGBG YBGBG GGGGG
+random_consistent,51,levar,True,4,adoce treva velar levar,YBBBY BYYYY YGYGG GGGGG
+top_frequency,51,levar,True,3,muito fazer levar,BBBBB BYBYG GGGGG
+entropy,51,levar,True,3,seria velar levar,BGYBY YGYGG GGGGG
+random_consistent,52,banco,False,6,zerar capou facho lasco danco manco,BBBYB YGBYB BGYBG BGBGG BGGGG BGGGG
+top_frequency,52,banco,True,4,muito sendo longo banco,BBBBG BBGBG BBGBG GGGGG
+entropy,52,banco,True,3,seria talco banco,BBBBY BGBGG GGGGG
+random_consistent,53,duelo,True,5,modas drogo duplo dublo duelo,BYYBB GBBBG GGBGG GGBGG GGGGG
+top_frequency,53,duelo,True,4,muito quero bueno duelo,BGBBG BGGBG BGGBG GGGGG
+entropy,53,duelo,True,3,seria multe duelo,BYBBB BGYBY GGGGG
+random_consistent,54,sendo,True,5,nocao igneo bento vendo sendo,YBBBG BBGYG BGGBG BGGGG GGGGG
+top_frequency,54,sendo,True,2,muito sendo,BBBBG GGGGG
+entropy,54,sendo,True,3,seria senso sendo,GGBBB GGGBG GGGGG
+random_consistent,55,culpa,True,3,volei aulas culpa,BBGBB YGGBB GGGGG
+top_frequency,55,culpa,True,3,muito nunca culpa,BGBBB BGBYG GGGGG
+entropy,55,culpa,True,3,seria cauta culpa,BBBBG GBYBG GGGGG
+random_consistent,56,achei,True,6,trapo sadia minai aguei alcei achei,BBYBB BYBYB BBBYG GBBGG GBYGG GGGGG
+top_frequency,56,achei,True,4,muito ainda abril achei,BBYBB GYBBB GBBYB GGGGG
+entropy,56,achei,True,3,seria alcei achei,BYBYY GBYGG GGGGG
+random_consistent,57,gamba,True,6,opero atada labia bamba samba gamba,BBBBB YBBBG BGYBG BGGGG BGGGG GGGGG
+top_frequency,57,gamba,True,5,muito fazem calma samba gamba,YBBBB BGBBY BGBYG BGGGG GGGGG
+entropy,57,gamba,True,4,seria cauta manga gamba,BBBBG BGBBG YGBYG GGGGG
+random_consistent,58,medem,True,4,guria sonhe melem medem,BBBBB BBBBY GGBGG GGGGG
+top_frequency,58,medem,True,3,muito mesma medem,GBBBB GGBYB GGGGG
+entropy,58,medem,True,4,seria teceu levem medem,BGBBB BGBGB BGBGG GGGGG
+random_consistent,59,veias,True,5,fomos gabes tesas heras veias,BBBBG BYBYG BGBGG BGBGG GGGGG
+top_frequency,59,veias,True,3,muito feira veias,BBGBB BGGBY GGGGG
+entropy,59,veias,False,6,seria leias ceias feias geias meias,YGBYY BGGGG BGGGG BGGGG BGGGG BGGGG
+random_consistent,60,viram,True,4,itera corai liras viram,YBBYY BBGGY BGGGB GGGGG
+top_frequency,60,viram,True,4,muito assim ficam viram,YBYBB YBBYG BGBGG GGGGG
+entropy,60,viram,True,6,seria mirar firam giram tiram viram,BBGYY YGGGB BGGGG BGGGG BGGGG GGGGG
+random_consistent,61,verao,True,4,guiam safar lerao verao,BBBGB BBBGY BGGGG GGGGG
+top_frequency,61,verao,True,4,muito sendo velho verao,BBBBG BGBBG GGBBG GGGGG
+entropy,61,verao,True,5,seria leram zerar terao verao,BGGBY BGGGB BGGGB BGGGG GGGGG
+random_consistent,62,jeito,True,4,levar cesso peido jeito,BGBBB BGBBG BGGBG GGGGG
+top_frequency,62,jeito,True,3,muito feito jeito,BBGGG BGGGG GGGGG
+entropy,62,jeito,True,4,seria deite feito jeito,BGBYB BGGGB BGGGG GGGGG
+random_consistent,63,chave,True,4,chiei chale chame chave,GGBYB GGGBG GGGBG GGGGG
+top_frequency,63,chave,True,5,muito fazer essas chega chave,BBBBB BYBYB YBBYB GGYBY GGGGG
+entropy,63,chave,True,5,seria cante chale chame chave,BYBBY GYBBG GGGBG GGGBG GGGGG
+random_consistent,64,sabor,True,5,apeia janto lacos safou sabor,YBBBB BGBBY BGBGY GGBGB GGGGG
+top_frequency,64,sabor,True,3,muito sobre sabor,BBBBY GYGYB GGGGG
+entropy,64,sabor,True,3,seria sacro sabor,GBYBY GGBYY GGGGG
+random_consistent,65,certa,True,3,quere verto certa,BBYYB BGGGB GGGGG
+top_frequency,65,certa,True,3,muito parte certa,BBBGB BYGGY GGGGG
+entropy,65,certa,True,3,seria terca certa,BGGBG YGGYG GGGGG
+random_consistent,66,opera,True,5,afofa solda otima ocupa opera,BBYBG BYBBG GBBBG GBBYG GGGGG
+top_frequency,66,opera,True,3,muito sobre opera,BBBBY BYBGY GGGGG
+entropy,66,opera,True,3,seria preta opera,BYYBG YYGBG GGGGG
+random_consistent,67,curta,True,5,rapaz graus abriu furna curta,YYBBB BYYYB YBGBY BGGBG GGGGG
+top_frequency,67,curta,True,2,muito curta,BGBGB GGGGG
+entropy,67,curta,True,4,seria torca carta curta,BBGBG YBGYG GBGGG GGGGG
+random_consistent,68,motos,True,4,nadai turve obsto motos,BBBBB YBBBB YBYYY GGGGG
+top_frequency,68,motos,True,3,muito motor motos,GBBYY GGGGB GGGGG
+entropy,68,motos,True,4,seria tosco fotos motos,YBBBB YGYBY BGGGG GGGGG
+random_consistent,69,valia,False,6,exaro atuns lacai galia balia falia,BBYBB YBBBB YGBYY BGGGG BGGGG BGGGG
+top_frequency,69,valia,True,6,muito ainda havia vazia varia valia,BBYBB YYBBG BGYGG GGBGG GGBGG GGGGG
+entropy,69,valia,True,2,seria valia,BBBGG GGGGG
+random_consistent,70,resto,True,5,cubro sirzo freso roseo resto,BBBYG YBYBG BYYYG GBGYG GGGGG
+top_frequency,70,resto,True,4,muito tanto certo resto,BBBGG BBBGG BGYGG GGGGG
+entropy,70,resto,True,3,seria remes resto,YGYBB GGBBY GGGGG
+random_consistent,71,padre,True,4,melar parte paire padre,BYBYY GGYBG GGBGG GGGGG
+top_frequency,71,padre,True,3,muito fazer padre,BBBBB BGBYY GGGGG
+entropy,71,padre,True,4,seria ardem ladre padre,BYYBY YYGYB BGGGG GGGGG
+random_consistent,72,vendi,True,4,enfie ignea venci vendi,YYBYB YBGYB GGGBG GGGGG
+top_frequency,72,vendi,True,3,muito ainda vendi,BBYBB BYGGB GGGGG
+entropy,72,vendi,True,5,seria deite fendi pendi vendi,BGBYB YGYBB BGGGG BGGGG GGGGG
+random_consistent,73,sabre,True,6,anima pelar grafe rache tarde sabre,YBBBB BYBYY BYYBG YGBBG BGYBG GGGGG
+top_frequency,73,sabre,True,4,muito fazer padre sabre,BBBBB BGBYY BGBGG GGGGG
+entropy,73,sabre,True,3,seria saber sabre,GYYBY GGGYY GGGGG
+random_consistent,74,bruto,True,4,vagar outro truco bruto,BBBBY BYYYG YGGBG GGGGG
+top_frequency,74,bruto,True,3,muito fruto bruto,BYBGG BGGGG GGGGG
+entropy,74,bruto,True,4,seria cobro bruno bruto,BBYBB BBYYG GGGBG GGGGG
+random_consistent,75,sacou,True,4,tiete usamo pousa sacou,BBBBB YYYBY BYYYY GGGGG
+top_frequency,75,sacou,True,6,muito houve falou parou casou sacou,BYBBY BYYBB BGBGG BGBGG YGYGG GGGGG
+entropy,75,sacou,True,4,seria salmo sacos sacou,GBBBY GGBBY GGGGB GGGGG
+random_consistent,76,racas,True,3,itera cocar racas,BBBYY BBGGY GGGGG
+top_frequency,76,racas,True,4,muito fazer caras racas,BBBBB BGBBY YGYGG GGGGG
+entropy,76,racas,True,3,seria rasgo racas,YBYBY GGYBB GGGGG
+random_consistent,77,joias,True,2,boias joias,BGGGG GGGGG
+top_frequency,77,joias,True,4,muito coisa goias joias,BBGBY BGGYY BGGGG GGGGG
+entropy,77,joias,True,5,seria dicas agias boias joias,YBBYY BYBGG BBGGG BGGGG GGGGG
+random_consistent,78,meteu,True,4,murro mediu mexeu meteu,GYBBB GGBBG GGBGG GGGGG
+top_frequency,78,meteu,True,2,muito meteu,GYBYB GGGGG
+entropy,78,meteu,True,3,seria teceu meteu,BGBBB YGBGG GGGGG
+random_consistent,79,rumos,True,6,antao couve ousou buxos juros rumos,BBBBY BYYBB BGYGB BGBGG BGYGG GGGGG
+top_frequency,79,rumos,True,3,muito humor rumos,YGBBY BGGGY GGGGG
+entropy,79,rumos,True,3,seria rosto rumos,YBYBB GYYBB GGGGG
+random_consistent,80,mande,True,4,alcei remas emano mande,YBBYB BYYYB YYYYB GGGGG
+top_frequency,80,mande,True,3,muito mesma mande,GBBBB GYBBY GGGGG
+entropy,80,mande,True,4,seria cante banhe mande,BYBBY BGGBG BGGBG GGGGG
+random_consistent,81,cavar,True,3,falai capas cavar,BGBGB GGBGB GGGGG
+top_frequency,81,cavar,False,6,muito fazer parar casar calar cacar,BBBBB BGBBG BGBGG GGBGG GGBGG GGBGG
+entropy,81,cavar,False,6,seria arcar cagar calar capar catar,BBYBY YBYGG GGBGG GGBGG GGBGG GGBGG
+random_consistent,82,casos,True,5,bento cavou calor cacos casos,BBBBY GGBGB GGBGB GGBGG GGGGG
+top_frequency,82,casos,True,4,muito sobre dados casos,BBBBY YYBBB BGBGG GGGGG
+entropy,82,casos,True,6,seria calos cabos cacos canos casos,YBBBY GGBGG GGBGG GGBGG GGBGG GGGGG
+random_consistent,83,poder,True,3,facas penou poder,BBBBB GYBYB GGGGG
+top_frequency,83,poder,True,3,muito sobre poder,BBBBY BGBYY GGGGG
+entropy,83,poder,True,3,seria prece poder,BYYBB GYYBB GGGGG
+random_consistent,84,vagas,True,4,adito rugam vegas vagas,YBBBB BBGGB GBGGG GGGGG
+top_frequency,84,vagas,True,4,muito fazer passa vagas,BBBBB BGBBB BGYBY GGGGG
+entropy,84,vagas,True,6,seria calos gatas bagas pagas vagas,YBBBY BGBBG YGBGG BGGGG BGGGG GGGGG
+random_consistent,85,algum,True,3,moves gabam algum,YBBBB YYBBG GGGGG
+top_frequency,85,algum,True,2,muito algum,YYBBB GGGGG
+entropy,85,algum,True,4,seria talco album algum,BBBBY BYYBB GGBGG GGGGG
+random_consistent,86,essas,True,4,moias saras estas essas,BBBGG YBBGG GGBGG GGGGG
+top_frequency,86,essas,True,3,muito fazer essas,BBBBB BYBYB GGGGG
+entropy,86,essas,True,4,seria cates adeus essas,YYBBY BYBYG YBYBG GGGGG
+random_consistent,87,expor,True,4,besta quero corem expor,BYBBB BBYYY BYYYB GGGGG
+top_frequency,87,expor,True,4,muito sobre redor expor,BBBBY BYBYY BYBGG GGGGG
+entropy,87,expor,True,3,seria prece expor,BYYBB YYYBB GGGGG
+random_consistent,88,leves,True,6,prato fingi zumbe leses ledes leves,BBBBB BBBBB BBBBY GGBGG GGBGG GGGGG
+top_frequency,88,leves,True,5,muito fazer esses deles leves,BBBBB BBBGB YBBGG BGYGG GGGGG
+entropy,88,leves,True,6,seria leste ledes lemes leoes leves,YGBBB GGYBY GGBGG GGBGG GGBGG GGGGG
+random_consistent,89,colar,True,3,arara coram colar,YYBBB GGYGB GGGGG
+top_frequency,89,colar,True,4,muito sobre forca colar,BBBBY BGBYB BGYYY GGGGG
+entropy,89,colar,True,3,seria arcar colar,BBYBY BBYGG GGGGG
+random_consistent,90,lixao,True,5,ienes poliu olhai limao lixao,YBBBB BYYYB YYBGY GGBGG GGGGG
+top_frequency,90,lixao,True,6,muito filho livro lindo licao lixao,BBYBG BGYBG GGBBG GGBBG GGBGG GGGGG
+entropy,90,lixao,True,4,seria limao licao lixao,BBBYY GGBGG GGBGG GGGGG
+random_consistent,91,deite,True,4,pondo dilui dacia deite,BBBYB GYBBB GBBYB GGGGG
+top_frequency,91,deite,True,4,muito feita leite deite,BBGGB BGGGB BGGGG GGGGG
+entropy,91,deite,True,2,seria deite,BGBYB GGGGG
+random_consistent,92,turbo,True,3,botei abato turbo,YYYBB BYBYG GGGGG
+top_frequency,92,turbo,True,5,muito outro turno turco turbo,BGBYG BGYYG GGGBG GGGBG GGGGG
+entropy,92,turbo,True,3,seria torco turbo,BBGBB GBGBG GGGGG
+random_consistent,93,traco,False,6,unhas traze trajo trago traio travo,BBBYB GGGBB GGGBG GGGBG GGGBG GGGBG
+top_frequency,93,traco,True,4,muito estao trago traco,BBBYG BBYYG GGGBG GGGGG
+entropy,93,traco,True,5,seria arcar braco fraco traco,BBYBY YGYBB BGGGG BGGGG GGGGG
+random_consistent,94,perto,True,4,facam vetou tenho perto,BBBBB BGYYB YGBBG GGGGG
+top_frequency,94,perto,True,4,muito tanto certo perto,BBBGG BBBGG BGGGG GGGGG
+entropy,94,perto,True,4,seria cervo termo perto,BGGBB BGGBG YGGBG GGGGG
+random_consistent,95,afins,True,4,furna dafne afano afins,YBBGY BYYGB GGBGB GGGGG
+top_frequency,95,afins,True,3,muito feira afins,BBGBB YBGBY GGGGG
+entropy,95,afins,True,3,seria dicas afins,YBBYY BYBYG GGGGG
+random_consistent,96,secas,True,2,desse secas,BGYYB GGGGG
+top_frequency,96,secas,True,4,muito fazer essas secas,BBBBB BYBYB YYBGG GGGGG
+entropy,96,secas,True,2,seria secas,GGBBY GGGGG
+random_consistent,97,cerco,True,5,atlas jogue breco perco cerco,BBBBB BYBBY BYYGG BGGGG GGGGG
+top_frequency,97,cerco,True,6,muito sendo velho ferro aereo cerco,BBBBG BGBBG BGBBG BGGBG BGGBG GGGGG
+entropy,97,cerco,True,3,seria cervo cerco,BGGBB GGGBG GGGGG
+random_consistent,98,ceder,True,5,foges ateei beber mexer ceder,BBBGB BBYGB BGBGG BGBGG GGGGG
+top_frequency,98,ceder,True,5,muito fazer beber dever ceder,BBBBB BBBGG BGBGG YGBGG GGGGG
+entropy,98,ceder,True,4,seria temer dever ceder,BGYBB BGBGG YGBGG GGGGG
+random_consistent,99,melao,True,5,alceu selai zelar pelam melao,YYBYB BGGGB BGGGB BGGGY GGGGG
+top_frequency,99,melao,True,3,muito mesmo melao,GBBBG GGBBG GGGGG
+entropy,99,melao,True,3,seria velam melao,BGBBY BGGGY GGGGG
+random_consistent,100,passa,True,4,prole pagam pasta passa,GBBBB GGBYB GGGBG GGGGG
+top_frequency,100,passa,True,3,muito fazer passa,BBBBB BGBBB GGGGG
+entropy,100,passa,True,4,seria causa massa passa,YBBBG BGBGG BGGGG GGGGG

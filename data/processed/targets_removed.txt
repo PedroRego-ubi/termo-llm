@@ -1,0 +1,22 @@
+# Alvos retirados manualmente depois da revisão do Pedro (10/12/2026).
+#
+# Critérios:
+#   (a) frequência dominada por nome próprio ou apelido;
+#   (b) insulto ou termo ofensivo;
+#   (c) não é palavra autónoma (prefixo).
+# Os critérios aplicam-se também às reservas: uma reserva que caia num deles é
+# acrescentada aqui e saltada.
+#
+# Substituição: cada removida é trocada, NA MESMA POSIÇÃO da lista de alvos, pela
+# reserva seguinte da ordem fixa (seed 42; reservas = posições 101, 102, ...).
+#
+# Formato: palavra_normalizada  # critério (forma acentuada)
+artur   # (a) nome próprio
+vadia   # (b) insulto
+paulo   # (a) nome próprio
+chica   # (a) nome próprio
+felix   # (a) nome próprio (félix)
+anglo   # (c) prefixo
+celia   # (a) nome próprio (célia)
+veado   # (b) termo ofensivo (insulto homofóbico no PT-BR)
+matos   # (a) apelido
